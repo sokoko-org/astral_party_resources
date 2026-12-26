@@ -2048,24 +2048,32 @@
  "1022": {
   "name": "果冻巫师",
   "files": [
+   "1022_果冻巫师/bust_1022_0.png",
+   "1022_果冻巫师/card_1022.png",
    "1022_果冻巫师/profilephoto_1022.png"
   ]
  },
  "1023": {
   "name": "魔法茶壶",
   "files": [
+   "1023_魔法茶壶/bust_1023_0.png",
+   "1023_魔法茶壶/card_1023.png",
    "1023_魔法茶壶/profilephoto_1023.png"
   ]
  },
  "1043": {
   "name": "迎宾燕",
   "files": [
+   "1043_迎宾燕/bust_1043_0.png",
+   "1043_迎宾燕/card_1043.png",
    "1043_迎宾燕/profilephoto_1043.png"
   ]
  },
  "1072": {
   "name": "玩具恐龙",
   "files": [
+   "1072_玩具恐龙/bust_1072_0.png",
+   "1072_玩具恐龙/card_1072.png",
    "1072_玩具恐龙/profilephoto_1072.png"
   ]
  },
@@ -2178,6 +2186,80 @@
    "111_墨影/thincard_111_Max.png"
   ]
  },
+ "1011": {
+  "name": "天王寺雅央",
+  "files": [
+   "1011_天王寺雅央/bust_1011_0.png",
+   "1011_天王寺雅央/bust_1011_0_sfw.png",
+   "1011_天王寺雅央/card_1011.png",
+   "1011_天王寺雅央/card_1011_sfw.png",
+   "1011_天王寺雅央/profilephoto_1011.png"
+  ]
+ },
+ "1040": {
+  "name": "糖果皮纳塔",
+  "files": [
+   "1040_糖果皮纳塔/bust_1040_0.png",
+   "1040_糖果皮纳塔/card_1040.png",
+   "1040_糖果皮纳塔/profilephoto_1040.png"
+  ]
+ },
+ "1045": {
+  "name": "铜盏仙鹤",
+  "files": [
+   "1045_铜盏仙鹤/bust_1045_0.png",
+   "1045_铜盏仙鹤/card_1045.png",
+   "1045_铜盏仙鹤/profilephoto_1045.png"
+  ]
+ },
+ "1058": {
+  "name": "智械中枢",
+  "files": [
+   "1058_智械中枢/bust_1058_0.png",
+   "1058_智械中枢/card_1058.png",
+   "1058_智械中枢/profilephoto_1058.png"
+  ]
+ },
+ "1008": {
+  "name": "狂躁红灵",
+  "files": [
+   "1008_狂躁红灵/bust_1008_0.png",
+   "1008_狂躁红灵/card_1008.png",
+   "1008_狂躁红灵/profilephoto_1008.png"
+  ]
+ },
+ "1028": {
+  "name": "蟹布罗",
+  "files": [
+   "1028_蟹布罗/bust_1028_0.png",
+   "1028_蟹布罗/card_1028.png",
+   "1028_蟹布罗/profilephoto_1028.png"
+  ]
+ },
+ "1029": {
+  "name": "虾布罗",
+  "files": [
+   "1029_虾布罗/bust_1029_0.png",
+   "1029_虾布罗/card_1029.png",
+   "1029_虾布罗/profilephoto_1029.png"
+  ]
+ },
+ "1030": {
+  "name": "金小鱼",
+  "files": [
+   "1030_金小鱼/bust_1030_0.png",
+   "1030_金小鱼/card_1030.png",
+   "1030_金小鱼/profilephoto_1030.png"
+  ]
+ },
+ "1054": {
+  "name": "三联爆竹呱",
+  "files": [
+   "1054_三联爆竹呱/bust_1054_0.png",
+   "1054_三联爆竹呱/card_1054.png",
+   "1054_三联爆竹呱/profilephoto_1054.png"
+  ]
+ },
  "305": {
   "name": "远野汉娜 (汉娜)",
   "files": [
@@ -2236,12 +2318,16 @@
  "1076": {
   "name": "潮流巫师",
   "files": [
+   "1076_潮流巫师/bust_1076_0.png",
+   "1076_潮流巫师/card_1076.png",
    "1076_潮流巫师/profilephoto_1076.png"
   ]
  },
  "1077": {
   "name": "果冻决斗者",
   "files": [
+   "1077_果冻决斗者/bust_1077_0.png",
+   "1077_果冻决斗者/card_1077.png",
    "1077_果冻决斗者/profilephoto_1077.png"
   ]
  },
@@ -2328,19 +2414,64 @@
  "1015": {
   "name": "氛围机器人",
   "files": [
+   "1015_氛围机器人/bust_1015_0.png",
+   "1015_氛围机器人/card_1015.png",
    "1015_氛围机器人/profilephoto_1015.png"
   ]
  },
  "1044": {
   "name": "家禽服务员",
   "files": [
+   "1044_家禽服务员/bust_1044_0.png",
+   "1044_家禽服务员/card_1044.png",
    "1044_家禽服务员/profilephoto_1044.png"
   ]
  },
- "1058": {
-  "name": "智械中枢",
+ "1063": {
+  "name": "机械四分卫",
   "files": [
-   "1058_智械中枢/profilephoto_1058.png"
+   "1063_机械四分卫/bust_1063_0.png",
+   "1063_机械四分卫/card_1063.png",
+   "1063_机械四分卫/profilephoto_1063.png"
+  ]
+ },
+ "1066": {
+  "name": "思维飞艇",
+  "files": [
+   "1066_思维飞艇/bust_1066_0.png",
+   "1066_思维飞艇/card_1066.png",
+   "1066_思维飞艇/profilephoto_1066.png"
+  ]
+ },
+ "1002": {
+  "name": "海盗鲨鱼",
+  "files": [
+   "1002_海盗鲨鱼/bust_1002_0.png",
+   "1002_海盗鲨鱼/card_1002.png",
+   "1002_海盗鲨鱼/profilephoto_1002.png"
+  ]
+ },
+ "1050": {
+  "name": "姬梦枫（友方）",
+  "files": [
+   "1050_姬梦枫_友方_/card_1050.png",
+   "1050_姬梦枫_友方_/profilephoto_1050_01.png"
+  ]
+ },
+ "1065": {
+  "name": "科技巨头嘎呜",
+  "files": [
+   "1065_科技巨头嘎呜/bust_1065_0.png",
+   "1065_科技巨头嘎呜/card_1065.png",
+   "1065_科技巨头嘎呜/profilephoto_1065.png"
+  ]
+ },
+ "1070": {
+  "name": "大盗",
+  "files": [
+   "1070_大盗/bust_1070_0.png",
+   "1070_大盗/card_1070.png",
+   "1070_大盗/profilephoto_1070.png"
   ]
  },
  "303": {
@@ -2392,25 +2523,85 @@
  "1014": {
   "name": "指挥平台",
   "files": [
+   "1014_指挥平台/bust_1014_0.png",
+   "1014_指挥平台/card_1014.png",
    "1014_指挥平台/profilephoto_1014.png"
   ]
  },
  "1034": {
   "name": "惊喜猴子盒",
   "files": [
+   "1034_惊喜猴子盒/bust_1034_0.png",
+   "1034_惊喜猴子盒/card_1034.png",
    "1034_惊喜猴子盒/profilephoto_1034.png"
   ]
  },
  "1037": {
   "name": "人工生命体—天崩",
   "files": [
+   "1037_人工生命体_天崩/bust_1037_0.png",
+   "1037_人工生命体_天崩/card_1037.png",
    "1037_人工生命体_天崩/profilephoto_1037.png"
   ]
  },
- "1066": {
-  "name": "思维飞艇",
+ "1026": {
+  "name": "天川真梦梓",
   "files": [
-   "1066_思维飞艇/profilephoto_1066.png"
+   "1026_天川真梦梓/bust_1026_0.png",
+   "1026_天川真梦梓/card_1026.png",
+   "1026_天川真梦梓/profilephoto_1026.png"
+  ]
+ },
+ "1038": {
+  "name": "人工生命体—噩兆",
+  "files": [
+   "1038_人工生命体_噩兆/bust_1038_0.png",
+   "1038_人工生命体_噩兆/card_1038.png",
+   "1038_人工生命体_噩兆/profilephoto_1038.png"
+  ]
+ },
+ "1042": {
+  "name": "武魂灵体-怨",
+  "files": [
+   "1042_武魂灵体_怨/bust_1042_0.png",
+   "1042_武魂灵体_怨/card_1042.png",
+   "1042_武魂灵体_怨/profilephoto_1042.png"
+  ]
+ },
+ "1047": {
+  "name": "铜盏鸳鸯",
+  "files": [
+   "1047_铜盏鸳鸯/bust_1047_0.png",
+   "1047_铜盏鸳鸯/card_1047.png",
+   "1047_铜盏鸳鸯/profilephoto_1047.png"
+  ]
+ },
+ "1069": {
+  "name": "罪恶茶壶",
+  "files": [
+   "1069_罪恶茶壶/bust_1069_0.png",
+   "1069_罪恶茶壶/card_1069.png",
+   "1069_罪恶茶壶/profilephoto_1069.png"
+  ]
+ },
+ "1071": {
+  "name": "孩子王嘎呜",
+  "files": [
+   "1071_孩子王嘎呜/bust_1071_0.png",
+   "1071_孩子王嘎呜/bust_1071_0_sfw.png",
+   "1071_孩子王嘎呜/card_1071.png",
+   "1071_孩子王嘎呜/card_1071_sfw.png",
+   "1071_孩子王嘎呜/profilephoto_1071.png"
+  ]
+ },
+ "1027": {
+  "name": "天川苍鲤",
+  "files": [
+   "1027_天川苍鲤/bust_1027_0.png",
+   "1027_天川苍鲤/bust_1027_0_sfw.png",
+   "1027_天川苍鲤/card_1027.png",
+   "1027_天川苍鲤/card_1027_sfw.png",
+   "1027_天川苍鲤/profilephoto_1027.png"
   ]
  },
  "304": {
@@ -2436,360 +2627,319 @@
    "304_多萝西_海兹/thincard_304.png"
   ]
  },
- "1026": {
-  "name": "天川真梦梓",
-  "files": [
-   "1026_天川真梦梓/profilephoto_1026.png"
-  ]
- },
- "1028": {
-  "name": "蟹布罗",
-  "files": [
-   "1028_蟹布罗/profilephoto_1028.png"
-  ]
- },
  "1036": {
   "name": "科学怪猿",
   "files": [
+   "1036_科学怪猿/bust_1036_0.png",
+   "1036_科学怪猿/card_1036.png",
    "1036_科学怪猿/profilephoto_1036.png"
   ]
  },
  "1061": {
   "name": "裁判艾米",
   "files": [
+   "1061_裁判艾米/bust_1061_0.png",
    "1061_裁判艾米/card2_1061.png",
+   "1061_裁判艾米/card_1061.png",
    "1061_裁判艾米/profilephoto_1061.png",
    "1061_裁判艾米/thincard_1061.png"
   ]
  },
- "1024": {
-  "name": "变异茶壶",
+ "1004": {
+  "name": "海盗王嘎呜",
   "files": [
-   "1024_变异茶壶/profilephoto_1024.png"
+   "1004_海盗王嘎呜/bust_1004_0.png",
+   "1004_海盗王嘎呜/card_1004.png",
+   "1004_海盗王嘎呜/profilephoto_1004.png"
   ]
  },
- "1056": {
-  "name": "智械海盗鲨",
+ "1013": {
+  "name": "舞狮嘎呜",
   "files": [
-   "1056_智械海盗鲨/profilephoto_1056.png"
-  ]
- },
- "1069": {
-  "name": "罪恶茶壶",
-  "files": [
-   "1069_罪恶茶壶/profilephoto_1069.png"
-  ]
- },
- "1001": {
-  "name": "小偷",
-  "files": [
-   "1001_小偷/profilephoto_1001.png"
-  ]
- },
- "1007": {
-  "name": "冰冷蓝灵",
-  "files": [
-   "1007_冰冷蓝灵/profilephoto_1007.png"
-  ]
- },
- "1009": {
-  "name": "刀剑灵体",
-  "files": [
-   "1009_刀剑灵体/profilephoto_1009.png"
-  ]
- },
- "1019": {
-  "name": "代理院长",
-  "files": [
-   "1019_代理院长/profilephoto_1019.png"
+   "1013_舞狮嘎呜/bust_1013_0.png",
+   "1013_舞狮嘎呜/card_1013.png",
+   "1013_舞狮嘎呜/profilephoto_1013.png"
   ]
  },
  "1035": {
   "name": "圆锯猴助手",
   "files": [
+   "1035_圆锯猴助手/bust_1035_0.png",
+   "1035_圆锯猴助手/card_1035.png",
    "1035_圆锯猴助手/profilephoto_1035.png"
   ]
  },
- "1054": {
-  "name": "三联爆竹呱",
+ "1073": {
+  "name": "采集小熊",
   "files": [
-   "1054_三联爆竹呱/profilephoto_1054.png"
+   "1073_采集小熊/bust_1073_0.png",
+   "1073_采集小熊/card_1073.png",
+   "1073_采集小熊/profilephoto_1073.png"
   ]
  },
  "1074": {
   "name": "闹钟猫头鹰",
   "files": [
+   "1074_闹钟猫头鹰/bust_1074_0.png",
+   "1074_闹钟猫头鹰/card_1074.png",
    "1074_闹钟猫头鹰/profilephoto_1074.png"
   ]
  },
- "1018": {
-  "name": "学院安全官",
+ "1010": {
+  "name": "长戟灵体",
   "files": [
-   "1018_学院安全官/profilephoto_1018.png"
-  ]
- },
- "1055": {
-  "name": "合体舞狮嘎呜",
-  "files": [
-   "1055_合体舞狮嘎呜/profilephoto_1055.png"
-  ]
- },
- "1062": {
-  "name": "机械投手",
-  "files": [
-   "1062_机械投手/profilephoto_1062.png"
+   "1010_长戟灵体/bust_1010_0.png",
+   "1010_长戟灵体/card_1010.png",
+   "1010_长戟灵体/profilephoto_1010.png"
   ]
  },
  "1017": {
   "name": "机械蛇龙",
   "files": [
+   "1017_机械蛇龙/bust_1017_0.png",
+   "1017_机械蛇龙/card_1017.png",
    "1017_机械蛇龙/profilephoto_1017.png"
   ]
  },
  "1021": {
   "name": "果冻护卫",
   "files": [
+   "1021_果冻护卫/bust_1021_0.png",
+   "1021_果冻护卫/card_1021.png",
    "1021_果冻护卫/profilephoto_1021.png"
-  ]
- },
- "1027": {
-  "name": "天川苍鲤",
-  "files": [
-   "1027_天川苍鲤/profilephoto_1027.png"
-  ]
- },
- "1032": {
-  "name": "练家子",
-  "files": [
-   "1032_练家子/profilephoto_1032.png"
-  ]
- },
- "1041": {
-  "name": "武魂灵体-戮",
-  "files": [
-   "1041_武魂灵体_戮/profilephoto_1041.png"
-  ]
- },
- "1067": {
-  "name": "典狱长",
-  "files": [
-   "1067_典狱长/profilephoto_1067.png"
-  ]
- },
- "1008": {
-  "name": "狂躁红灵",
-  "files": [
-   "1008_狂躁红灵/profilephoto_1008.png"
-  ]
- },
- "1033": {
-  "name": "科学怪人",
-  "files": [
-   "1033_科学怪人/profilephoto_1033.png"
-  ]
- },
- "1046": {
-  "name": "铜盏孔雀",
-  "files": [
-   "1046_铜盏孔雀/profilephoto_1046.png"
-  ]
- },
- "1047": {
-  "name": "铜盏鸳鸯",
-  "files": [
-   "1047_铜盏鸳鸯/profilephoto_1047.png"
-  ]
- },
- "1063": {
-  "name": "机械四分卫",
-  "files": [
-   "1063_机械四分卫/profilephoto_1063.png"
-  ]
- },
- "1065": {
-  "name": "科技巨头嘎呜",
-  "files": [
-   "1065_科技巨头嘎呜/profilephoto_1065.png"
-  ]
- },
- "1070": {
-  "name": "大盗",
-  "files": [
-   "1070_大盗/profilephoto_1070.png"
-  ]
- },
- "1071": {
-  "name": "孩子王嘎呜",
-  "files": [
-   "1071_孩子王嘎呜/profilephoto_1071.png"
-  ]
- },
- "1075": {
-  "name": "急救兔兔",
-  "files": [
-   "1075_急救兔兔/profilephoto_1075.png"
-  ]
- },
- "1078": {
-  "name": "果冻大法师",
-  "files": [
-   "1078_果冻大法师/profilephoto_1078.png"
-  ]
- },
- "1025": {
-  "name": "海王鲨",
-  "files": [
-   "1025_海王鲨/profilephoto_1025.png"
-  ]
- },
- "1031": {
-  "name": "大嗓门",
-  "files": [
-   "1031_大嗓门/profilephoto_1031.png"
-  ]
- },
- "1038": {
-  "name": "人工生命体—噩兆",
-  "files": [
-   "1038_人工生命体_噩兆/profilephoto_1038.png"
-  ]
- },
- "1045": {
-  "name": "铜盏仙鹤",
-  "files": [
-   "1045_铜盏仙鹤/profilephoto_1045.png"
   ]
  },
  "1059": {
   "name": "宝藏桶",
   "files": [
+   "1059_宝藏桶/bust_1059_0.png",
+   "1059_宝藏桶/card_1059.png",
    "1059_宝藏桶/profilephoto_1059.png"
   ]
  },
- "1003": {
-  "name": "嘎呜",
+ "1024": {
+  "name": "变异茶壶",
   "files": [
-   "1003_嘎呜/profilephoto_1003.png"
+   "1024_变异茶壶/bust_1024_0.png",
+   "1024_变异茶壶/card_1024.png",
+   "1024_变异茶壶/profilephoto_1024.png"
   ]
  },
- "1039": {
-  "name": "人工生命体—混乱",
+ "1056": {
+  "name": "智械海盗鲨",
   "files": [
-   "1039_人工生命体_混乱/profilephoto_1039.png"
+   "1056_智械海盗鲨/bust_1056_0.png",
+   "1056_智械海盗鲨/card_1056.png",
+   "1056_智械海盗鲨/profilephoto_1056.png"
   ]
  },
- "1040": {
-  "name": "糖果皮纳塔",
+ "1007": {
+  "name": "冰冷蓝灵",
   "files": [
-   "1040_糖果皮纳塔/profilephoto_1040.png"
+   "1007_冰冷蓝灵/bust_1007_0.png",
+   "1007_冰冷蓝灵/card_1007.png",
+   "1007_冰冷蓝灵/profilephoto_1007.png"
   ]
  },
  "1064": {
   "name": "机械监控师",
   "files": [
+   "1064_机械监控师/bust_1064_0.png",
+   "1064_机械监控师/card_1064.png",
    "1064_机械监控师/profilephoto_1064.png"
-  ]
- },
- "1068": {
-  "name": "看守",
-  "files": [
-   "1068_看守/profilephoto_1068.png"
-  ]
- },
- "1004": {
-  "name": "海盗王嘎呜",
-  "files": [
-   "1004_海盗王嘎呜/profilephoto_1004.png"
   ]
  },
  "1005": {
   "name": "海盗精锐",
   "files": [
+   "1005_海盗精锐/bust_1005_0.png",
+   "1005_海盗精锐/card_1005.png",
    "1005_海盗精锐/profilephoto_1005.png"
   ]
  },
- "1048": {
-  "name": "姬梦枫（鸳鸯意识）",
+ "1078": {
+  "name": "果冻大法师",
   "files": [
-   "1048_姬梦枫_鸳鸯意识_/profilephoto_1048.png"
+   "1078_果冻大法师/bust_1078_0.png",
+   "1078_果冻大法师/card_1078.png",
+   "1078_果冻大法师/profilephoto_1078.png"
   ]
  },
- "1050": {
-  "name": "姬梦枫（友方）",
+ "1001": {
+  "name": "小偷",
   "files": [
-   "1050_姬梦枫_友方_/profilephoto_1050_01.png"
+   "1001_小偷/bust_1001_0.png",
+   "1001_小偷/card_1001.png",
+   "1001_小偷/profilephoto_1001.png"
   ]
  },
- "1057": {
-  "name": "智械海王鲨",
+ "1009": {
+  "name": "刀剑灵体",
   "files": [
-   "1057_智械海王鲨/profilephoto_1057.png"
+   "1009_刀剑灵体/bust_1009_0.png",
+   "1009_刀剑灵体/card_1009.png",
+   "1009_刀剑灵体/profilephoto_1009.png"
   ]
  },
- "1011": {
-  "name": "天王寺雅央",
+ "1019": {
+  "name": "代理院长",
   "files": [
-   "1011_天王寺雅央/profilephoto_1011.png"
+   "1019_代理院长/bust_1019_0.png",
+   "1019_代理院长/card_1019.png",
+   "1019_代理院长/profilephoto_1019.png"
   ]
  },
- "1013": {
-  "name": "舞狮嘎呜",
+ "1003": {
+  "name": "嘎呜",
   "files": [
-   "1013_舞狮嘎呜/profilephoto_1013.png"
+   "1003_嘎呜/bust_1003_0.png",
+   "1003_嘎呜/card_1003.png",
+   "1003_嘎呜/profilephoto_1003.png"
   ]
  },
- "1020": {
-  "name": "果冻战士",
+ "1046": {
+  "name": "铜盏孔雀",
   "files": [
-   "1020_果冻战士/profilephoto_1020.png"
+   "1046_铜盏孔雀/bust_1046_0.png",
+   "1046_铜盏孔雀/card_1046.png",
+   "1046_铜盏孔雀/profilephoto_1046.png"
   ]
  },
- "1042": {
-  "name": "武魂灵体-怨",
+ "1075": {
+  "name": "急救兔兔",
   "files": [
-   "1042_武魂灵体_怨/profilephoto_1042.png"
+   "1075_急救兔兔/bust_1075_0.png",
+   "1075_急救兔兔/card_1075.png",
+   "1075_急救兔兔/profilephoto_1075.png"
   ]
  },
- "1002": {
-  "name": "海盗鲨鱼",
+ "1018": {
+  "name": "学院安全官",
   "files": [
-   "1002_海盗鲨鱼/profilephoto_1002.png"
+   "1018_学院安全官/bust_1018_0.png",
+   "1018_学院安全官/card_1018.png",
+   "1018_学院安全官/card_1018_sfw.png",
+   "1018_学院安全官/profilephoto_1018.png"
   ]
  },
- "1010": {
-  "name": "长戟灵体",
+ "1055": {
+  "name": "合体舞狮嘎呜",
   "files": [
-   "1010_长戟灵体/profilephoto_1010.png"
+   "1055_合体舞狮嘎呜/bust_1055_0.png",
+   "1055_合体舞狮嘎呜/card_1055.png",
+   "1055_合体舞狮嘎呜/profilephoto_1055.png"
   ]
  },
- "1029": {
-  "name": "虾布罗",
+ "1062": {
+  "name": "机械投手",
   "files": [
-   "1029_虾布罗/profilephoto_1029.png"
-  ]
- },
- "1030": {
-  "name": "金小鱼",
-  "files": [
-   "1030_金小鱼/profilephoto_1030.png"
-  ]
- },
- "1053": {
-  "name": "失控凤凰",
-  "files": [
-   "1053_失控凤凰/profilephoto_1053.png"
+   "1062_机械投手/bust_1062_0.png",
+   "1062_机械投手/card_1062.png",
+   "1062_机械投手/profilephoto_1062.png"
   ]
  },
  "1016": {
   "name": "爆竹呱呱",
   "files": [
+   "1016_爆竹呱呱/bust_1016_0.png",
+   "1016_爆竹呱呱/card_1016.png",
    "1016_爆竹呱呱/profilephoto_1016.png"
   ]
  },
- "1073": {
-  "name": "采集小熊",
+ "1041": {
+  "name": "武魂灵体-戮",
   "files": [
-   "1073_采集小熊/profilephoto_1073.png"
+   "1041_武魂灵体_戮/bust_1041_0.png",
+   "1041_武魂灵体_戮/card_1041.png",
+   "1041_武魂灵体_戮/profilephoto_1041.png"
+  ]
+ },
+ "1048": {
+  "name": "姬梦枫（鸳鸯意识）",
+  "files": [
+   "1048_姬梦枫_鸳鸯意识_/bust_1048_0.png",
+   "1048_姬梦枫_鸳鸯意识_/card_1048.png",
+   "1048_姬梦枫_鸳鸯意识_/profilephoto_1048.png"
+  ]
+ },
+ "1067": {
+  "name": "典狱长",
+  "files": [
+   "1067_典狱长/bust_1067_0.png",
+   "1067_典狱长/card_1067.png",
+   "1067_典狱长/profilephoto_1067.png"
+  ]
+ },
+ "1032": {
+  "name": "练家子",
+  "files": [
+   "1032_练家子/bust_1032_0.png",
+   "1032_练家子/card_1032.png",
+   "1032_练家子/profilephoto_1032.png"
+  ]
+ },
+ "1031": {
+  "name": "大嗓门",
+  "files": [
+   "1031_大嗓门/bust_1031_0.png",
+   "1031_大嗓门/card_1031.png",
+   "1031_大嗓门/profilephoto_1031.png"
+  ]
+ },
+ "1039": {
+  "name": "人工生命体—混乱",
+  "files": [
+   "1039_人工生命体_混乱/bust_1039_0.png",
+   "1039_人工生命体_混乱/card_1039.png",
+   "1039_人工生命体_混乱/profilephoto_1039.png"
+  ]
+ },
+ "1053": {
+  "name": "失控凤凰",
+  "files": [
+   "1053_失控凤凰/bust_1053_0.png",
+   "1053_失控凤凰/card_1053.png",
+   "1053_失控凤凰/profilephoto_1053.png"
+  ]
+ },
+ "1033": {
+  "name": "科学怪人",
+  "files": [
+   "1033_科学怪人/bust_1033_0.png",
+   "1033_科学怪人/card_1033.png",
+   "1033_科学怪人/profilephoto_1033.png"
+  ]
+ },
+ "1025": {
+  "name": "海王鲨",
+  "files": [
+   "1025_海王鲨/bust_1025_0.png",
+   "1025_海王鲨/card_1025.png",
+   "1025_海王鲨/profilephoto_1025.png"
+  ]
+ },
+ "1057": {
+  "name": "智械海王鲨",
+  "files": [
+   "1057_智械海王鲨/bust_1057_0.png",
+   "1057_智械海王鲨/card_1057.png",
+   "1057_智械海王鲨/profilephoto_1057.png"
+  ]
+ },
+ "1068": {
+  "name": "看守",
+  "files": [
+   "1068_看守/bust_1068_0.png",
+   "1068_看守/card_1068.png",
+   "1068_看守/profilephoto_1068.png"
+  ]
+ },
+ "1020": {
+  "name": "果冻战士",
+  "files": [
+   "1020_果冻战士/bust_1020_0.png",
+   "1020_果冻战士/card_1020.png",
+   "1020_果冻战士/profilephoto_1020.png"
   ]
  }
 }

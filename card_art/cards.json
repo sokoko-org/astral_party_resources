@@ -1,0 +1,318 @@
+{
+ "10001": {
+  "name": "攻击(中)",
+  "image": "handcard/10001.png"
+ },
+ "10002": {
+  "name": "防御(中)",
+  "image": "handcard/10002.png"
+ },
+ "10003": {
+  "name": "攻击(大)",
+  "image": "handcard/10003.png"
+ },
+ "10004": {
+  "name": "防御(大)",
+  "image": "handcard/10004.png"
+ },
+ "10005": {
+  "name": "攻击(特大)",
+  "image": "handcard/10005.png"
+ },
+ "10006": {
+  "name": "防御(特大)",
+  "image": "handcard/10006.png"
+ },
+ "10007": {
+  "name": "名刀：嘎呜切",
+  "image": "handcard/10007.png"
+ },
+ "10008": {
+  "name": "暗影突袭",
+  "image": "handcard/10008.png"
+ },
+ "10009": {
+  "name": "蓄力",
+  "image": "handcard/10009.png"
+ },
+ "10010": {
+  "name": "全力攻击",
+  "image": "handcard/10010.png"
+ },
+ "10011": {
+  "name": "毒牙",
+  "image": "handcard/10011.png"
+ },
+ "10012": {
+  "name": "撕咬",
+  "image": "handcard/10012.png"
+ },
+ "10013": {
+  "name": "龙之咆哮",
+  "image": "handcard/10013.png"
+ },
+ "10014": {
+  "name": "闪避反击",
+  "image": "handcard/10014.png"
+ },
+ "20001": {
+  "name": "激光",
+  "image": "handcard/20001.png"
+ },
+ "20002": {
+  "name": "巧克力蛋糕",
+  "image": "handcard/20002.png"
+ },
+ "20003": {
+  "name": "保护屏障",
+  "image": "handcard/20003.png"
+ },
+ "20004": {
+  "name": "钓鱼执法",
+  "image": "handcard/20004.png"
+ },
+ "20005": {
+  "name": "遥控骰子",
+  "image": "handcard/20005.png"
+ },
+ "20006": {
+  "name": "以毒攻毒",
+  "image": "handcard/20006.png"
+ },
+ "20007": {
+  "name": "灵魂链接",
+  "image": "handcard/20007.png"
+ },
+ "20008": {
+  "name": "狂暴",
+  "image": "handcard/20008.png"
+ },
+ "20009": {
+  "name": "自爆",
+  "image": "handcard/20009.png"
+ },
+ "20010": {
+  "name": "路障",
+  "image": "handcard/20010.png"
+ },
+ "20011": {
+  "name": "方向抉择",
+  "image": "handcard/20011.png"
+ },
+ "20012": {
+  "name": "皮筋弹弓",
+  "image": "handcard/20012.png"
+ },
+ "20013": {
+  "name": "板砖",
+  "image": "handcard/20013.png"
+ },
+ "20014": {
+  "name": "汉堡",
+  "image": "handcard/20014.png"
+ },
+ "20015": {
+  "name": "以牙还牙",
+  "image": "handcard/20015.png"
+ },
+ "20017": {
+  "name": "错误的目标",
+  "image": "handcard/20017.png"
+ },
+ "20018": {
+  "name": "爆破专家",
+  "image": "handcard/20018.png"
+ },
+ "20019": {
+  "name": "过期便当",
+  "image": "handcard/20019.png"
+ },
+ "20020": {
+  "name": "丧心病狂",
+  "image": "handcard/20020.png"
+ },
+ "20021": {
+  "name": "传递炸弹",
+  "image": "handcard/20021.png"
+ },
+ "20022": {
+  "name": "抢夺",
+  "image": "handcard/20022.png"
+ },
+ "20023": {
+  "name": "拾荒",
+  "image": "handcard/20023.png"
+ },
+ "20024": {
+  "name": "随机传送门",
+  "image": "handcard/20024.png"
+ },
+ "20025": {
+  "name": "雪球攻击",
+  "image": "handcard/20025.png"
+ },
+ "20026": {
+  "name": "定向加速",
+  "image": "handcard/20026.png"
+ },
+ "20027": {
+  "name": "符卡-福",
+  "image": "handcard/20027.png"
+ },
+ "20028": {
+  "name": "符卡-祸",
+  "image": "handcard/20028.png"
+ },
+ "20029": {
+  "name": "符卡-祸",
+  "image": "handcard/20028.png"
+ },
+ "20030": {
+  "name": "活体书页",
+  "image": "handcard/20030.png"
+ },
+ "20031": {
+  "name": "活体书页",
+  "image": "handcard/20030.png"
+ },
+ "20032": {
+  "name": "命运的指引",
+  "image": "handcard/20032.png"
+ },
+ "20033": {
+  "name": "强化拒止",
+  "image": "handcard/20033.png"
+ },
+ "21001": {
+  "name": "轨道炮",
+  "image": "handcard/21001.png"
+ },
+ "21002": {
+  "name": "你有我有",
+  "image": "handcard/21002.png"
+ },
+ "21003": {
+  "name": "加急加快",
+  "image": "handcard/21003.png"
+ },
+ "21004": {
+  "name": "王之力",
+  "image": "handcard/21004.png"
+ },
+ "21005": {
+  "name": "岿然不动",
+  "image": "handcard/21005.png"
+ },
+ "21006": {
+  "name": "奢华大餐",
+  "image": "handcard/21006.png"
+ },
+ "21007": {
+  "name": "定向爆破",
+  "image": "handcard/21007.png"
+ },
+ "21008": {
+  "name": "支援",
+  "image": "handcard/21008.png"
+ },
+ "21009": {
+  "name": "高升炮",
+  "image": "handcard/21009.png"
+ },
+ "21010": {
+  "name": "是他干的",
+  "image": "handcard/21010.png"
+ },
+ "21012": {
+  "name": "对怪激光",
+  "image": "handcard/20001.png"
+ },
+ "21013": {
+  "name": "对怪板砖",
+  "image": "handcard/20013.png"
+ },
+ "21014": {
+  "name": "支援口香糖",
+  "image": "handcard/21014.png"
+ },
+ "21015": {
+  "name": "能量补充棒",
+  "image": "handcard/21015.png"
+ },
+ "21016": {
+  "name": "大聪明软糖",
+  "image": "handcard/21016.png"
+ },
+ "21017": {
+  "name": "古怪的附灵物",
+  "image": "handcard/21017.png"
+ },
+ "21018": {
+  "name": "释放青魂",
+  "image": "handcard/21018.png"
+ },
+ "21019": {
+  "name": "释放赤魂",
+  "image": "handcard/21019.png"
+ },
+ "21020": {
+  "name": "彩羽",
+  "image": "handcard/21020.png"
+ },
+ "21021": {
+  "name": "振作起来",
+  "image": "handcard/21021.png"
+ },
+ "21022": {
+  "name": "灰烬之羽",
+  "image": "handcard/21022.png"
+ },
+ "21023": {
+  "name": "吉星高照",
+  "image": "handcard/21023.png"
+ },
+ "21024": {
+  "name": "人机交融",
+  "image": "handcard/21024.png"
+ },
+ "21025": {
+  "name": "罪证嫌疑",
+  "image": "handcard/21025.png"
+ },
+ "21026": {
+  "name": "疾行菇",
+  "image": "handcard/21026.png"
+ },
+ "21027": {
+  "name": "仙品杨桃",
+  "image": "handcard/21027.png"
+ },
+ "21028": {
+  "name": "芳香蜜桃",
+  "image": "handcard/21028.png"
+ },
+ "21029": {
+  "name": "招财树",
+  "image": "handcard/21029.png"
+ },
+ "21030": {
+  "name": "开花仙人球",
+  "image": "handcard/21030.png"
+ },
+ "21031": {
+  "name": "电流蒲公英",
+  "image": "handcard/21031.png"
+ },
+ "21032": {
+  "name": "鼓舞",
+  "image": "handcard/21032.png"
+ },
+ "21033": {
+  "name": "甜甜圈",
+  "image": "handcard/21033.png"
+ },
+ "21034": {
+  "name": "突击挑战",
+  "image": "handcard/21034.png"
+ }
+}
